@@ -1,0 +1,4 @@
+faster-whisper>=1.0
+numpy
+ollama>=0.4
+piper-tts>=1.4
